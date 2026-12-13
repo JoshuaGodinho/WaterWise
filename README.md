@@ -1,5 +1,25 @@
-# WaterWise
-As part of our Advanced Management course, I had to propose a project idea therefore I propose a healthcare project i.e. a smart water bottle with a weight detection tool that helps us identify the consumption of water  through weight deficit. This bottle in collaboration with a web application tracks the consumption of water for a person and sets reminders to consume water whenever the consumer is deficient.
-I recognise the pivotal role that hydration plays in a consumer’s wellbeing and the dissatisfaction of existing manual tracking systems. To address this gap our team has developed a Smart hydration system around a technologically advanced water bottle and a seamlessly integration web application.
-The motivation behind this project lies in our commitment to preventive healthcare and foster a culture of well being, envisioning a positive societal impact which drove us not only to create a solution to measure water consumption but also actively encourages users to consume water.
-![image](https://github.com/JoshuaGodinho/WaterWise-/assets/69786791/abe272a5-405a-44f1-808e-b7aadd1b622e)
+# WaterWise: Smart Hydration System
+
+A product proposal for a smart water bottle that tracks how much you drink by weight, paired with a web app that reminds you to stay hydrated. Built for the Advanced Project Management course (EMGT 335) at Santa Clara University.
+
+## Business problem
+Dehydration hurts focus, energy and long-term health, yet most people don't track how much water they drink. Existing options are manual logging apps that people stop using after a few days.
+
+## The problem
+Design a product that measures water intake automatically, without the user logging anything, and nudges them at the right time when they fall behind.
+
+## The solution
+- **Smart bottle:** a weight sensor in the base detects how much water was consumed from the drop in weight.
+- **Web app:** syncs with the bottle, tracks daily intake against a personal goal, and sends reminders when the user is behind.
+- **Project plan:** the full project management package (scope, schedule, budget, risks and stakeholders) is in the report and slides in this repo.
+
+![WaterWise](https://github.com/JoshuaGodinho/WaterWise-/assets/69786791/abe272a5-405a-44f1-808e-b7aadd1b622e)
+
+## Impact
+- Effortless, accurate hydration tracking that people keep using.
+- Supports preventive healthcare by building better daily habits.
+- Potential uses in workplaces, gyms, elder care and hospitals, where monitoring fluid intake matters.
+
+## Files
+- `Advanced Project Management Report.pdf`: full project plan
+- `EMGT-335 PPT.pptx`: presentation
